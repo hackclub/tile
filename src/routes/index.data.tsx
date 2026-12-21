@@ -332,11 +332,7 @@ const predefinedContent = [
 // Preload function that generates 10x5 grid of tiles
 // This function is automatically called by SolidStart before the page loads
 // when using file-based routing with the .data.ts naming convention
-export default function preloadTiles({
-  params,
-  location,
-  intent,
-}: {
+export default function preloadTiles(_options: {
   params: any;
   location: any;
   intent: 'initial' | 'navigate' | 'native' | 'preload';
@@ -347,7 +343,6 @@ export default function preloadTiles({
   for (let row = 0; row < 35; row++) {
     const tileRow: Tile[] = [];
     for (let col = 0; col < 10; col++) {
-      const contentIndex = (row * 10 + col) % predefinedContent.length;
       tileRow.push({
         row,
         col,

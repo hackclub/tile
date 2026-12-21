@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+.output
+.vinxi
+.nitro
+tiles
+**/.env*
+*.log
+.DS_Store
