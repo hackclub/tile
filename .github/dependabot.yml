@@ -7,6 +7,14 @@ updates:
     groups:
       dependencies:
         patterns: ['*']
+    ignore:
+      # solidstart 2.2 still needs solid 1.x
+      - dependency-name: solid-js
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@solidjs/router'
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@solidjs/meta'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:
