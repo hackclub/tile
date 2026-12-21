@@ -94,7 +94,7 @@ export default function Home() {
       ScrollSmoother,
       ScrollToPlugin,
       DrawSVGPlugin,
-      MotionPathHelper
+      MotionPathHelper,
     );
 
     ScrollSmoother.create({

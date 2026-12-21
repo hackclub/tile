@@ -8,13 +8,7 @@ export interface Tile {
 
 const arrow = () => {
   return (
-    <svg
-      width="19"
-      height="18"
-      viewBox="0 0 19 18"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
+    <svg width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path
         d="M8.64633 1.78238L14.7176 7.8536L0.161053 7.8536L0.161051 9.85329L14.7176 9.85329L8.64633 15.9245L10.0605 17.3387L18.5458 8.85345L10.0605 0.368164L8.64633 1.78238Z"
         fill="black"
@@ -117,9 +111,7 @@ const predefinedContent = [
     '',
     '',
     '',
-    <h3>
-      your tile must fit within the 10x10 cm base & be no more than 15cm tall
-    </h3>,
+    <h3>your tile must fit within the 10x10 cm base & be no more than 15cm tall</h3>,
     <h3>(you may print in multiple parts)</h3>,
     '',
     '',
@@ -208,11 +200,7 @@ const predefinedContent = [
     <a href="/tile-base.step" download="tile-base.step" class="no-fall">
       <img src="/tile.png" />
     </a>,
-    <a
-      href="/tile-base-hollow.step"
-      download="tile-base-hollow.step"
-      class="no-fall"
-    >
+    <a href="/tile-base-hollow.step" download="tile-base-hollow.step" class="no-fall">
       <img src="/tile-hollow.png" />
     </a>,
     <>
@@ -239,18 +227,7 @@ const predefinedContent = [
     '',
     '',
   ],
-  [
-    '',
-    '',
-    '',
-    '',
-    <h2>little bits</h2>,
-    <h3>(max 5 of each)</h3>,
-    '',
-    '',
-    '',
-    '',
-  ],
+  ['', '', '', '', <h2>little bits</h2>, <h3>(max 5 of each)</h3>, '', '', '', ''],
 
   [
     '',
